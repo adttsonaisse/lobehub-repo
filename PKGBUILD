@@ -2,7 +2,7 @@
 # Repack dari .deb resmi lobehub/lobehub. Tidak memakai debtap dan tidak build dari source.
 
 pkgname=lobehub-bin
-pkgver=2.3.6
+pkgver=2.3.7
 pkgrel=1
 pkgdesc='LobeHub Desktop — AI workspace & super-agents desktop app (repack dari .deb resmi)'
 arch=('x86_64')
@@ -27,8 +27,8 @@ optdepends=(
 )
 options=('!strip' '!debug')
 noextract=("lobehub-desktop_${pkgver}_amd64.deb")
-source=("lobehub-desktop_2.3.6_amd64.deb::https://github.com/lobehub/lobehub/releases/download/v2.3.6/lobehub-desktop_2.3.6_amd64.deb")
-sha256sums=('1795e30c74d388a641b37c80ee9d3e16b4646c2ae1aed23a53743f4d710d7b38')
+source=("lobehub-desktop_2.3.7_amd64.deb::https://github.com/lobehub/lobehub/releases/download/v2.3.7/lobehub-desktop_2.3.7_amd64.deb")
+sha256sums=('e8518e2f3d851dc2493233b96ff3712373fcf8ae0d0da26dbc6386382f2c2f70')
 
 _deb="lobehub-desktop_${pkgver}_amd64.deb"
 
